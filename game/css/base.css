@@ -1,0 +1,10 @@
+/* base.css — reset and page ground for Mosslight Atlas. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #0b1410 radial-gradient(1200px 700px at 50% 30%, #17301f 0%, #0b1410 70%);
+  color: #e8f2e4;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#fallback { display: none; }
