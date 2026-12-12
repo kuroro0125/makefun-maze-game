@@ -1,0 +1,3 @@
+/* theme.css — page-level accents matching the hedge-garden biome. */
+::selection { background: #3f7a4a; color: #fffbe8; }
+canvas:focus { outline: 2px solid #b7e39a; outline-offset: 3px; }
